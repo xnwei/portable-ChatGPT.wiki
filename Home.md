@@ -1,1 +1,1 @@
-Welcome to the portable-ChatGPT wiki!
+Welcome to the AI家電-蛋白粉 wiki!
