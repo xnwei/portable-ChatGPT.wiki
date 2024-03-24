@@ -1,1 +1,1 @@
-Welcome to the AI家電-蛋白粉 wiki!
+歡迎來到 AI家電-蛋白粉 wiki!
